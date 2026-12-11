@@ -84,7 +84,6 @@ jobs:
             # Dépendances du thème
             cd web/app/themes/byt3lab-theme
             composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
-
             cd ../../../..
 
             chmod +x vendor/bin/* vendor/wp-cli/wp-cli/bin/wp 2>/dev/null || true
