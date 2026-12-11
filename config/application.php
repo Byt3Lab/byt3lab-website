@@ -201,3 +201,9 @@ if (!defined('ABSPATH')) {
  */
 Config::define('WP_REDIS_HOST', 'redis');
 Config::define('WP_REDIS_PORT', 6379);
+
+
+/**
+ * Acron Configuration
+ */
+Config::define('ACORN_STORAGE_PATH', dirname(__DIR__) . '/web/app/cache/acorn');
