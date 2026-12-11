@@ -75,6 +75,7 @@ jobs:
             cd $RELEASE_DIR
 
             # Configuration de Acorn et des répertoires partagés
+            
             mkdir -p $BASE_DIR/shared/web/app/cache/acorn
             chown deploy:www-data $BASE_DIR/shared/web/app/cache/acorn
             chmod 775 $BASE_DIR/shared/web/app/cache/acorn
