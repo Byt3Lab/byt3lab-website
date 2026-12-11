@@ -84,14 +84,14 @@ jobs:
             # Dépendances du thème
             cd web/app/themes/byt3lab-theme
             composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
+
+            cd ../../../..
             
             # Créer le cache Acorn accessible en écriture
             mkdir -p web/app/cache/acorn/framework/cache
             chmod -R 775 web/app/cache
             chmod g+s web/app/cache
             chgrp -R www-data web/app/cache 2>/dev/null || true
-
-            cd ../../../..
 
             chmod +x vendor/bin/* vendor/wp-cli/wp-cli/bin/wp 2>/dev/null || true
             chmod +x vendor/wp-cli/wp-cli/php/boot-fs.php 2>/dev/null || true
