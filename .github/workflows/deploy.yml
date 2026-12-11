@@ -74,6 +74,12 @@ jobs:
             set -e
             cd $RELEASE_DIR
 
+            # Configuration de Acorn et des répertoires partagés
+            mkdir -p $BASE_DIR/shared/web/app/cache/acorn
+            chown deploy:www-data $BASE_DIR/shared/web/app/cache/acorn
+            chmod 775 $BASE_DIR/shared/web/app/cache/acorn
+            chmod g+s $BASE_DIR/shared/web/app/cache/acorn
+
             ln -sfn $BASE_DIR/shared/.env .env
 
             mkdir -p $BASE_DIR/shared/web/app/uploads
