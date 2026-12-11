@@ -206,4 +206,4 @@ Config::define('WP_REDIS_PORT', 6379);
 /**
  * Acron Configuration
  */
-Config::define('ACORN_STORAGE_PATH', dirname(__DIR__) . '/web/app/cache/acorn');
+Config::define('ACORN_STORAGE_PATH', '/var/www/byt3lab-website/current/web/app/cache/acorn');
