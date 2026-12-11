@@ -2,7 +2,7 @@
     <div class="c-hero__slider">
         @foreach($slides as $index => $slide)
             <div class="c-hero__slide {{ $index === 0 ? 'is-active' : '' }}"
-                 style="background-image: linear-gradient({{ $slide['overlay'] }}, {{ $slide['overlay'] }}), url('{{ $slide['image'] }}');">
+                style="background-image: {{ $slide['background'] }};">
                 <div class="container c-hero__container">
                     <span class="c-hero__subtitle">{{ $slide['subtitle'] }}</span>
                     <h1 class="a-title a-title--hero c-hero__title">{{ $slide['title'] }}</h1>

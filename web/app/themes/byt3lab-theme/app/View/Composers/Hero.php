@@ -17,7 +17,7 @@ class Hero extends Composer
 
     private function slides(): array
     {
-        return [
+        $raw = [
             [
                 'subtitle' => 'Révolution Technologique',
                 'title'    => 'Bâtir la première puissance technologique africaine',
@@ -43,5 +43,11 @@ class Hero extends Composer
                 'cta'      => ['text' => 'Se former avec nous', 'url' => 'formations'],
             ],
         ];
+
+        // Calcul du background-image complet pour chaque slide
+        return array_map(function (array $slide) {
+            $slide['background'] = "linear-gradient({$slide['overlay']}, {$slide['overlay']}), url('{$slide['image']}')";
+            return $slide;
+        }, $raw);
     }
 }
