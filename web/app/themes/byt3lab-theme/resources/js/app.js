@@ -13,6 +13,7 @@ import Works from './modules/works.js';
 import Counters from './modules/counters.js';
 import BlogCatalog from './modules/blog-catalog.js';
 import Lightbox from './modules/lightbox.js';
+import PortfolioModal from './modules/portfolio.js';
 
 document.addEventListener('DOMContentLoaded', () => {
     initBootstrap();
@@ -27,4 +28,5 @@ document.addEventListener('DOMContentLoaded', () => {
     Testimonials.init();
     BlogCatalog.init();
     Lightbox.init();
+    PortfolioModal.init();
 });

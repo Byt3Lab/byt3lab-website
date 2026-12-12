@@ -23,7 +23,7 @@ class Pricing extends Composer
         return [
             [
                 'plan'        => 'Idée / Start-up',
-                'currency'    => '$',
+                'currency'    => 'XAF',
                 'price'       => '19',
                 'period'      => '/mois',
                 'description' => 'Idéal pour les entrepreneurs solos ou les projets en phase de lancement.',
@@ -40,7 +40,7 @@ class Pricing extends Composer
             ],
             [
                 'plan'        => 'Établissement / PME',
-                'currency'    => '$',
+                'currency'    => 'XAF',
                 'price'       => '39',
                 'period'      => '/mois',
                 'description' => 'Parfait pour les écoles en croissance utilisant notre écosystème SUKU.',
@@ -57,7 +57,7 @@ class Pricing extends Composer
             ],
             [
                 'plan'        => 'Grand Compte',
-                'currency'    => '$',
+                'currency'    => 'XAF',
                 'price'       => '59',
                 'period'      => '/mois',
                 'description' => 'Pour les infrastructures complexes exigeant du sur-mesure total.',

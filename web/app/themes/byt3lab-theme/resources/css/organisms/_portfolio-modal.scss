@@ -1,0 +1,152 @@
+.c-portfolio-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    &[hidden] {
+        display: none;
+    }
+
+    &.is-open {
+        opacity: 1;
+
+        .c-portfolio-modal__content {
+            transform: translateY(0) scale(1);
+        }
+    }
+
+    &__backdrop {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(4px);
+        cursor: pointer;
+    }
+
+    &__content {
+        position: relative;
+        background: #fff;
+        border-radius: 12px;
+        max-width: 900px;
+        width: 100%;
+        max-height: 90vh;
+        display: flex;
+        flex-direction: row;
+        overflow: hidden;
+        transform: translateY(24px) scale(0.98);
+        transition: transform 0.3s ease;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    }
+
+    &__close {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        z-index: 10;
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: #333;
+        transition: all 0.2s ease;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+        &:hover {
+            background: #fff;
+            color: #000;
+            transform: rotate(90deg);
+        }
+    }
+
+    // Colonne de gauche : Image pleine hauteur/largeur
+    &__media {
+        width: 45%; // Un peu plus large pour l'image
+        position: relative;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; // L'image remplit tout l'espace
+            display: block;
+        }
+    }
+
+    // Colonne de droite : Contenu
+    &__body {
+        width: 55%;
+        padding: 3rem 2.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        overflow-y: auto;
+    }
+
+    &__title {
+        font-family: var(--font-title, inherit);
+        font-size: 1.3rem; // Taille légèrement réduite
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.8; // Plus d'espace entre les lignes
+        margin-bottom: 1.25rem;
+    }
+
+    // La barre de séparation
+    &__separator {
+        width: 40px;
+        height: 4px;
+        background-color: var(--color-primary, #20A3DB);
+        border-radius: 2px;
+        margin-bottom: 1.5rem;
+    }
+
+    &__description {
+        color: #64748b;
+        font-size: 1rem;
+        line-height: 1.7;
+        margin-bottom: 2.5rem;
+    }
+
+    &__cta {
+        align-self: flex-start;
+    }
+
+    // Responsive : On passe en colonne sur mobile
+    @media (max-width: 768px) {
+        padding: 0.5rem;
+
+        &__content {
+            flex-direction: column;
+            max-height: 95vh;
+        }
+
+        &__media {
+            width: 100%;
+            height: 250px; // Hauteur fixe sur mobile
+        }
+
+        &__body {
+            width: 100%;
+            padding: 1.5rem;
+        }
+
+        &__title {
+            font-size: 1.4rem; // Réduit aussi sur mobile
+        }
+
+        &__description {
+            margin-bottom: 1.5rem;
+        }
+    }
+}

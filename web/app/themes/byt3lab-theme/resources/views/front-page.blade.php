@@ -8,4 +8,8 @@
   @include('sections.about-tools')
   @include('sections.pricing')
   @include('sections.counter')
+  @include('sections.portfolio')
+  @include('sections.testimonials')
+  @include('sections.team')
+  @include('sections.contact')
 @endsection
