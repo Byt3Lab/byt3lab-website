@@ -1,4 +1,4 @@
-<section class="c-pricing" @style(['background-image' => "url('{$background}')"])>
+<section class="c-pricing" style="background-image: url('{{ $background }}');">
     <div class="container">
 
         <div class="c-pricing__header">
