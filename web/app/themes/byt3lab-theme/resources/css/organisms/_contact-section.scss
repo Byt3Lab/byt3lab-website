@@ -1,15 +1,4 @@
 // src/scss/organisms/_contact-section.scss
-/*.o-contact-section {
-    background-color: var(--color-dark);
-    
-    .m-contact-form {
-        background-color: rgba(255, 255, 255, 0.02);
-        border: 1px solid rgba(255, 255, 255, 0.05);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    }
-}*/
-
-// src/scss/organisms/_contact-section.scss
 .o-contact-section {
     background-color: var(--color-dark, #050607);
     color: var(--color-white, #FFFFFF);
@@ -46,6 +35,19 @@
         color: rgba(255, 255, 255, 0.5);
     }
 
+    // Styles pour les icônes sociales en mode sombre (par défaut)
+    .a-social-icon {
+        color: var(--color-white);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        
+        &:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: var(--color-white);
+        }
+    }
+
+    // ─── MODIFICATEUR LIGHT ───
     &--light {
         background-color: var(--color-white, #FFFFFF);
         color: var(--color-dark, #050607);
@@ -60,7 +62,7 @@
         }
 
         .m-contact-form {
-            background-color: var(--color-gray-dark, #f8f9fa);
+            background-color: var(--color-gray-dark, #f8f9fa); // ou #fff si tu préfères
             border: 1px solid rgba(5, 6, 7, 0.05);
             box-shadow: 0 10px 30px rgba(5, 6, 7, 0.05);
         }
@@ -85,5 +87,74 @@
         .a-info-icon {
             color: var(--color-secondary);
         }
+
+        // Correction pour les icônes sociales en mode light
+        .a-social-icon {
+            color: var(--color-dark);
+            border: 1px solid rgba(5, 6, 7, 0.15);
+            
+            &:hover {
+                background-color: var(--color-primary);
+                border-color: var(--color-primary);
+                color: var(--color-white);
+            }
+        }
+    }
+}
+
+// ─── FIX POUR CONTACT FORM 7 (Spécifique au DOM de CF7) ───
+.wpcf7-form {
+    p {
+        margin-bottom: 0;
+    }
+
+    .form-floating {
+        position: relative;
+
+        // CF7 entoure l'input d'un span
+        > .wpcf7-form-control-wrap {
+            display: block;
+            width: 100%;
+
+            // On applique le style au vrai input
+            > .form-control {
+                height: calc(3.5rem + 2px);
+                padding: 1rem 0.75rem;
+                min-height: calc(3.5rem + 2px);
+                width: 100%;
+            }
+
+            // Hauteur spécifique pour le textarea
+            > textarea.form-control {
+                height: 150px;
+                min-height: 150px;
+            }
+        }
+
+        // Le label en position absolue
+        > label {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            padding: 1rem 0.75rem;
+            pointer-events: none;
+            border: 1px solid transparent;
+            transform-origin: 0 0;
+            transition: opacity 0.1s ease-in-out, transform 0.1s ease-in-out;
+            z-index: 2;
+        }
+
+        // L'animation quand on clique ou que le champ est rempli
+        > .wpcf7-form-control-wrap > .form-control:focus ~ label,
+        > .wpcf7-form-control-wrap > .form-control:not(:placeholder-shown) ~ label {
+            opacity: 0.65;
+            transform: scale(0.85) translateY(-0.5rem) translateX(0.15rem);
+        }
+    }
+
+    // Le bouton submit prend toute la largeur
+    .wpcf7-submit {
+        width: 100%;
     }
 }

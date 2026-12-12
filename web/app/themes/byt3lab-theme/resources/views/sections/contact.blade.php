@@ -37,42 +37,12 @@
                     </div>
                 </div>
             </div>
-
+            
             <div class="col-lg-7">
-                {{-- L'attribut action="#" sera remplacé par l'URL de traitement du formulaire --}}
-                <form class="m-contact-form p-4 p-md-5 rounded-3" data-contact-form>
-                    <div class="row g-3">
-                        <div class="col-md-6">
-                            <div class="form-floating">
-                                <input type="text" class="form-control a-input" id="userName" name="name" placeholder="Your Name" required>
-                                <label for="userName" class="a-label">Your Name</label>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="form-floating">
-                                <input type="email" class="form-control a-input" id="userEmail" name="email" placeholder="Your Email" required>
-                                <label for="userEmail" class="a-label">Your Email</label>
-                            </div>
-                        </div>
-                        <div class="col-12">
-                            <div class="form-floating">
-                                <input type="text" class="form-control a-input" id="formSubject" name="subject" placeholder="Subject" required>
-                                <label for="formSubject" class="a-label">Subject</label>
-                            </div>
-                        </div>
-                        <div class="col-12">
-                            <div class="form-floating mb-3">
-                                <textarea class="form-control a-input a-textarea" id="formMessage" name="message" placeholder="Message" style="height: 150px" required></textarea>
-                                <label for="formMessage" class="a-label">Message</label>
-                            </div>
-                        </div>
-                        <div class="col-12">
-                            <button type="submit" class="btn a-button a-button--primary-futurist w-100 text-uppercase fw-bold py-3 shadow">
-                                Submit
-                            </button>
-                        </div>
-                    </div>
-                </form>
+                {{-- Intégration de Contact Form 7 --}}
+                <div class="m-contact-form p-4 p-md-5 rounded-3">
+                    {!! do_shortcode('[contact-form-7 id="48f422c" title="Formulaire de contact 1"]') !!}
+                </div>
             </div>
         </div>
 

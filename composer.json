@@ -42,6 +42,7 @@
     "wp-cli/wp-cli": "^2.12",
     "wp-cli/wp-cli-bundle": "^2.11",
     "wp-plugin/contact-form-7": "^6.2",
+    "wp-plugin/wp-mail-smtp": "^4.11",
     "wp-theme/twentytwentyfive": "^1.0"
   },
   "require-dev": {
