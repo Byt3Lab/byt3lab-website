@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d731be66acb1bcd6cd17ab66d283afe3",
+    "content-hash": "97702ef00f0dae86cb5673ffcbf093b5",
     "packages": [
         {
             "name": "composer/ca-bundle",
@@ -5696,6 +5696,37 @@
                 "source": "https://github.com/wp-cli/wp-config-transformer/tree/v1.4.7"
             },
             "time": "2026-10-06T06:18:26+00:00"
+        },
+        {
+            "name": "wp-plugin/contact-form-7",
+            "version": "6.2.6",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/contact-form-7/",
+                "reference": "tags/6.2.6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "Rock Lobster Inc."
+                }
+            ],
+            "description": "Just another contact form plugin. Simple but flexible.",
+            "homepage": "https://contactform7.com/",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/contact-form-7/#developers",
+                "issues": "https://wordpress.org/support/plugin/contact-form-7",
+                "source": "https://plugins.svn.wordpress.org/contact-form-7"
+            },
+            "time": "2026-11-23T02:31:55+00:00"
         },
         {
             "name": "wp-theme/twentytwentyfive",
